@@ -51,4 +51,4 @@ npm run novo -- <submatéria>/<projeto>
 
 ## Créditos
 
-Ícones Puffy Filled por [Icons8](https://icons8.com). 3D com Three.js (MIT), câmera com camera-controls (MIT). Fontes Atkinson Hyperlegible Next e Mono (Braille Institute) e Space Grotesk e Caveat (SIL OFL).
+Ícones Puffy Filled por [Icons8](https://icons8.com). 3D com Three.js (MIT), câmera com camera-controls (MIT). Fontes Figtree e Space Grotesk (SIL OFL).
