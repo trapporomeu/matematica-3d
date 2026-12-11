@@ -1,5 +1,5 @@
 /**
- * Catálogo de Matemática 3D: submatérias e projetos, na ordem da lista geral (1 a 169; do 120 em diante, os temas acrescentados depois).
+ * Catálogo de Matemática 3D: submatérias e projetos, na ordem da lista geral (1 a 232; do 120 em diante, os temas acrescentados depois; "medio": ensino médio).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -152,6 +152,65 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "vistas-e-perspectiva",
           "titulo": "Vistas e perspectiva",
           "descricao": "Um objeto visto de frente, de lado e de cima."
+        },
+        {
+          "numero": 225,
+          "slug": "trigonometria-no-triangulo",
+          "titulo": "Trigonometria no triângulo retângulo",
+          "descricao": "Seno, cosseno e tangente medindo alturas."
+        },
+        {
+          "numero": 226,
+          "slug": "geometria-analitica",
+          "titulo": "Geometria analítica",
+          "descricao": "Pontos, retas e circunferências no plano cartesiano.",
+          "medio": true
+        },
+        {
+          "numero": 227,
+          "slug": "conicas",
+          "titulo": "Cônicas",
+          "descricao": "Elipse, parábola e hipérbole cortando um cone.",
+          "medio": true
+        }
+      ]
+    },
+    {
+      "slug": "numeros",
+      "nome": "Números e operações",
+      "descricao": "Decimais, múltiplos e divisores, sequências e números complexos.",
+      "projetos": [
+        {
+          "numero": 220,
+          "slug": "numeros-decimais",
+          "titulo": "Números decimais",
+          "descricao": "Décimos, centésimos e a vírgula no dinheiro e nas medidas."
+        },
+        {
+          "numero": 221,
+          "slug": "multiplos-e-divisores",
+          "titulo": "Múltiplos e divisores",
+          "descricao": "Primos, MMC e MDC com blocos e malhas."
+        },
+        {
+          "numero": 222,
+          "slug": "sequencias-e-padroes",
+          "titulo": "Sequências e padrões",
+          "descricao": "Descobrir a regra e prever o próximo termo."
+        },
+        {
+          "numero": 223,
+          "slug": "pa-e-pg",
+          "titulo": "Progressões (PA e PG)",
+          "descricao": "Sequências que somam ou multiplicam sempre o mesmo valor.",
+          "medio": true
+        },
+        {
+          "numero": 224,
+          "slug": "numeros-complexos",
+          "titulo": "Números complexos",
+          "descricao": "O plano de Argand-Gauss e a rotação por i.",
+          "medio": true
         }
       ]
     },
@@ -219,6 +278,38 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "potencias-e-notacao-cientifica",
           "titulo": "Potências e notação científica",
           "descricao": "Do átomo à galáxia em potências de 10."
+        },
+        {
+          "numero": 228,
+          "slug": "equacao-do-segundo-grau",
+          "titulo": "Equação do 2º grau",
+          "descricao": "Completar quadrados de verdade e a fórmula de Bhaskara."
+        },
+        {
+          "numero": 229,
+          "slug": "contagem",
+          "titulo": "Contagem e árvore de possibilidades",
+          "descricao": "Quantas combinações de roupa, senha ou placa existem."
+        },
+        {
+          "numero": 230,
+          "slug": "juros",
+          "titulo": "Juros simples e compostos",
+          "descricao": "Como uma dívida ou uma poupança cresce com o tempo."
+        },
+        {
+          "numero": 231,
+          "slug": "exponencial-e-logaritmo",
+          "titulo": "Exponencial e logaritmo",
+          "descricao": "Crescimento que dobra e a função que desfaz isso.",
+          "medio": true
+        },
+        {
+          "numero": 232,
+          "slug": "matrizes-e-sistemas",
+          "titulo": "Matrizes e sistemas lineares",
+          "descricao": "Tabelas de números e planos que se cruzam no espaço.",
+          "medio": true
         }
       ]
     }
