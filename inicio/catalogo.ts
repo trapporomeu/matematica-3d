@@ -1,5 +1,5 @@
 /**
- * Catálogo de Matemática 3D: submatérias e projetos, na ordem da lista geral (1 a 232; do 120 em diante, os temas acrescentados depois; "medio": ensino médio).
+ * Catálogo de Matemática 3D: submatérias e projetos, na ordem da lista geral (1 a 323; do 120 em diante, os temas acrescentados depois).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -61,6 +61,24 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "dinheiro",
           "titulo": "Dinheiro e troco",
           "descricao": "Cédulas, moedas e contas de compra e troco."
+        },
+        {
+          "numero": 304,
+          "slug": "adicao-e-subtracao",
+          "titulo": "Adição e subtração",
+          "descricao": "Juntar, tirar e comparar na reta numérica."
+        },
+        {
+          "numero": 305,
+          "slug": "tabelas-e-graficos",
+          "titulo": "Tabelas e gráficos",
+          "descricao": "Contar, organizar e mostrar em barras e pictogramas."
+        },
+        {
+          "numero": 306,
+          "slug": "localizacao-e-caminhos",
+          "titulo": "Localização e caminhos",
+          "descricao": "Direita, esquerda e trajetos na malha quadriculada."
         }
       ]
     },
@@ -163,15 +181,49 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 226,
           "slug": "geometria-analitica",
           "titulo": "Geometria analítica",
-          "descricao": "Pontos, retas e circunferências no plano cartesiano.",
-          "medio": true
+          "descricao": "Pontos, retas e circunferências no plano cartesiano."
         },
         {
           "numero": 227,
           "slug": "conicas",
           "titulo": "Cônicas",
-          "descricao": "Elipse, parábola e hipérbole cortando um cone.",
-          "medio": true
+          "descricao": "Elipse, parábola e hipérbole cortando um cone."
+        },
+        {
+          "numero": 310,
+          "slug": "prismas-e-piramides",
+          "titulo": "Prismas e pirâmides",
+          "descricao": "Faces, arestas, vértices, área e volume."
+        },
+        {
+          "numero": 311,
+          "slug": "cilindro-cone-e-esfera",
+          "titulo": "Cilindro, cone e esfera",
+          "descricao": "Áreas e volumes dos corpos redondos."
+        },
+        {
+          "numero": 312,
+          "slug": "relacoes-metricas",
+          "titulo": "Relações métricas no triângulo retângulo",
+          "descricao": "Altura, projeções e catetos."
+        },
+        {
+          "numero": 313,
+          "slug": "lei-dos-senos-e-cossenos",
+          "titulo": "Lei dos senos e dos cossenos",
+          "descricao": "Medir triângulos que não são retângulos."
+        },
+        {
+          "numero": 314,
+          "slug": "mosaicos",
+          "titulo": "Mosaicos e ladrilhamentos",
+          "descricao": "Quais polígonos cobrem o chão sem deixar buracos."
+        },
+        {
+          "numero": 315,
+          "slug": "construcoes-geometricas",
+          "titulo": "Construções com régua e compasso",
+          "descricao": "Mediatriz, bissetriz e polígonos regulares."
         }
       ]
     },
@@ -202,15 +254,31 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 223,
           "slug": "pa-e-pg",
           "titulo": "Progressões (PA e PG)",
-          "descricao": "Sequências que somam ou multiplicam sempre o mesmo valor.",
-          "medio": true
+          "descricao": "Sequências que somam ou multiplicam sempre o mesmo valor."
         },
         {
           "numero": 224,
           "slug": "numeros-complexos",
           "titulo": "Números complexos",
-          "descricao": "O plano de Argand-Gauss e a rotação por i.",
-          "medio": true
+          "descricao": "O plano de Argand-Gauss e a rotação por i."
+        },
+        {
+          "numero": 307,
+          "slug": "conjuntos-numericos",
+          "titulo": "Conjuntos numéricos",
+          "descricao": "Naturais, inteiros, racionais, irracionais e reais."
+        },
+        {
+          "numero": 308,
+          "slug": "raizes-e-radicais",
+          "titulo": "Raízes e radicais",
+          "descricao": "Raiz quadrada como lado do quadrado e raiz cúbica como aresta do cubo."
+        },
+        {
+          "numero": 309,
+          "slug": "regra-de-tres",
+          "titulo": "Regra de três",
+          "descricao": "Grandezas direta e inversamente proporcionais."
         }
       ]
     },
@@ -301,15 +369,61 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 231,
           "slug": "exponencial-e-logaritmo",
           "titulo": "Exponencial e logaritmo",
-          "descricao": "Crescimento que dobra e a função que desfaz isso.",
-          "medio": true
+          "descricao": "Crescimento que dobra e a função que desfaz isso."
         },
         {
           "numero": 232,
           "slug": "matrizes-e-sistemas",
           "titulo": "Matrizes e sistemas lineares",
-          "descricao": "Tabelas de números e planos que se cruzam no espaço.",
-          "medio": true
+          "descricao": "Tabelas de números e planos que se cruzam no espaço."
+        },
+        {
+          "numero": 316,
+          "slug": "funcao-afim",
+          "titulo": "Função afim",
+          "descricao": "Retas, taxa de variação e o ponto onde cruza o eixo."
+        },
+        {
+          "numero": 317,
+          "slug": "funcao-quadratica",
+          "titulo": "Função quadrática",
+          "descricao": "A parábola, o vértice e as raízes."
+        },
+        {
+          "numero": 318,
+          "slug": "sistemas-de-equacoes",
+          "titulo": "Sistemas de equações",
+          "descricao": "Duas retas se cruzando no plano."
+        },
+        {
+          "numero": 319,
+          "slug": "produtos-notaveis",
+          "titulo": "Produtos notáveis",
+          "descricao": "O quadrado da soma montado com peças de área."
+        },
+        {
+          "numero": 320,
+          "slug": "inequacoes",
+          "titulo": "Inequações",
+          "descricao": "Intervalos na reta e regiões no plano."
+        },
+        {
+          "numero": 321,
+          "slug": "media-moda-e-mediana",
+          "titulo": "Média, moda e mediana",
+          "descricao": "O equilíbrio da média numa gangorra de dados."
+        },
+        {
+          "numero": 322,
+          "slug": "analise-combinatoria",
+          "titulo": "Análise combinatória",
+          "descricao": "Permutações, arranjos e combinações."
+        },
+        {
+          "numero": 323,
+          "slug": "polinomios",
+          "titulo": "Polinômios",
+          "descricao": "Grau, raízes e o gráfico de cada um."
         }
       ]
     }
