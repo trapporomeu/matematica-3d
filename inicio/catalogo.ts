@@ -1,5 +1,5 @@
 /**
- * Catálogo de Matemática 3D: submatérias e projetos, na ordem da lista geral (1 a 119).
+ * Catálogo de Matemática 3D: submatérias e projetos, na ordem da lista geral (1 a 169; do 120 em diante, os temas acrescentados depois).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -49,6 +49,18 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "relogio-e-calendario",
           "titulo": "Relógio e calendário",
           "descricao": "Horas, dias, semanas e meses."
+        },
+        {
+          "numero": 159,
+          "slug": "multiplicacao-e-divisao",
+          "titulo": "Multiplicação e divisão",
+          "descricao": "Grupos iguais, malhas e repartir em partes iguais."
+        },
+        {
+          "numero": 160,
+          "slug": "dinheiro",
+          "titulo": "Dinheiro e troco",
+          "descricao": "Cédulas, moedas e contas de compra e troco."
         }
       ]
     },
@@ -110,6 +122,36 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "angulos",
           "titulo": "Ângulos",
           "descricao": "Transferidor 3D e ângulos no cotidiano."
+        },
+        {
+          "numero": 161,
+          "slug": "area-e-perimetro",
+          "titulo": "Área e perímetro",
+          "descricao": "O contorno e o espaço de dentro de uma figura."
+        },
+        {
+          "numero": 162,
+          "slug": "poligonos",
+          "titulo": "Polígonos",
+          "descricao": "Triângulos, quadriláteros e os outros, com lados e ângulos."
+        },
+        {
+          "numero": 163,
+          "slug": "circunferencia-e-pi",
+          "titulo": "Circunferência e o número π",
+          "descricao": "Desenrole a roda e descubra o π."
+        },
+        {
+          "numero": 164,
+          "slug": "tales-e-semelhanca",
+          "titulo": "Teorema de Tales e semelhança",
+          "descricao": "Figuras ampliadas, sombras e retas paralelas."
+        },
+        {
+          "numero": 165,
+          "slug": "vistas-e-perspectiva",
+          "titulo": "Vistas e perspectiva",
+          "descricao": "Um objeto visto de frente, de lado e de cima."
         }
       ]
     },
@@ -153,6 +195,30 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "estatistica",
           "titulo": "Estatística",
           "descricao": "Gráficos 3D com dados da própria turma."
+        },
+        {
+          "numero": 166,
+          "slug": "equacoes-na-balanca",
+          "titulo": "Equações na balança",
+          "descricao": "Resolver uma equação é deixar a balança em equilíbrio."
+        },
+        {
+          "numero": 167,
+          "slug": "numeros-inteiros",
+          "titulo": "Números inteiros na reta",
+          "descricao": "Negativos, positivos e o zero no termômetro e no elevador."
+        },
+        {
+          "numero": 168,
+          "slug": "razao-proporcao-e-porcentagem",
+          "titulo": "Razão, proporção e porcentagem",
+          "descricao": "Receitas, mapas e descontos."
+        },
+        {
+          "numero": 169,
+          "slug": "potencias-e-notacao-cientifica",
+          "titulo": "Potências e notação científica",
+          "descricao": "Do átomo à galáxia em potências de 10."
         }
       ]
     }
