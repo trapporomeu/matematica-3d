@@ -60,3 +60,7 @@ O site sai em https://trapporomeu.github.io/matematica-3d/ e é publicado sozinh
 
 - Uma vez só, no GitHub: Settings → Pages → Source: **GitHub Actions**.
 - O caminho `/matematica-3d/` está em `BASE_PUBLICADO` no `vite.config.ts`. Com domínio próprio, troque por `'/'`.
+
+## Licença
+
+Código sob a licença MIT: veja o arquivo [LICENSE](LICENSE).
